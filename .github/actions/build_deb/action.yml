@@ -31,7 +31,7 @@ runs:
       run: |
         cd "_build/sources"
         sudo apt update
-        sudo apt install devscripts
+        sudo apt --assume-yes install devscripts
         sudo apt --assume-yes -o Dpkg::Options::="--force-confold" build-dep .
 
     - name: Set unstable version
